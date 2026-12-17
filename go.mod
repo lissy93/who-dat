@@ -2,7 +2,7 @@ module github.com/lissy93/who-dat
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/likexian/whois v1.15.7
